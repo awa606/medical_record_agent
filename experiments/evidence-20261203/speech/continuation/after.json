@@ -1,0 +1,812 @@
+{
+  "scope": "已给出的合成角色和说话人编号，逐轮离线临时草稿",
+  "guard": true,
+  "files_lf_sha256": {
+    "correction.py": "eea67b3be35b21da7b1bcc100030e2afdca04ff153753c83a2e7a7f663803763",
+    "live_fact_preview.py": "781dea4090cb98b9559efef7bedf9651fb305add105c4f21dc18adf554c01a2e",
+    "joint_measurements.py": "773ea868dc39e12e1eee96cc2fa048fab7ed19ef872855302db0a24d377e366a",
+    "check.py": "cb706ca0ac4a4ec26f6bd103f5e09b02c785ae2387ebc42c7ddc3db7f664b4c0",
+    "guard.py": "aace73f214c12ed01f70f70781117b402d66c19892306b51a4584ec2cd519ff1"
+  },
+  "passed": 18,
+  "total": 18,
+  "prefixes": 58,
+  "cases": [
+    {
+      "name": "第三句换到咳嗽",
+      "passed": true,
+      "steps": [
+        {
+          "step": 1,
+          "expected": "untouched",
+          "ok": true,
+          "other_fields_and_reviews_unchanged": true,
+          "projected": "我昨晚吃的是布洛芬。",
+          "sources": [
+            "line-1"
+          ],
+          "issues": []
+        },
+        {
+          "step": 2,
+          "expected": "keep",
+          "ok": true,
+          "other_fields_and_reviews_unchanged": true,
+          "projected": "昨晚我吃的是对乙酰氨基酚",
+          "sources": [
+            "line-2"
+          ],
+          "issues": []
+        },
+        {
+          "step": 3,
+          "expected": "keep",
+          "ok": true,
+          "other_fields_and_reviews_unchanged": true,
+          "projected": "昨晚我吃的是对乙酰氨基酚",
+          "sources": [
+            "line-2"
+          ],
+          "issues": []
+        }
+      ]
+    },
+    {
+      "name": "医生问后患者回答",
+      "passed": true,
+      "steps": [
+        {
+          "step": 1,
+          "expected": "untouched",
+          "ok": true,
+          "other_fields_and_reviews_unchanged": true,
+          "projected": "我昨晚吃的是布洛芬。",
+          "sources": [
+            "line-1"
+          ],
+          "issues": []
+        },
+        {
+          "step": 2,
+          "expected": "keep",
+          "ok": true,
+          "other_fields_and_reviews_unchanged": true,
+          "projected": "昨晚我吃的是对乙酰氨基酚",
+          "sources": [
+            "line-2"
+          ],
+          "issues": []
+        },
+        {
+          "step": 3,
+          "expected": "keep",
+          "ok": true,
+          "other_fields_and_reviews_unchanged": true,
+          "projected": "昨晚我吃的是对乙酰氨基酚",
+          "sources": [
+            "line-2"
+          ],
+          "issues": []
+        },
+        {
+          "step": 4,
+          "expected": "keep",
+          "ok": true,
+          "other_fields_and_reviews_unchanged": true,
+          "projected": "昨晚我吃的是对乙酰氨基酚",
+          "sources": [
+            "line-2"
+          ],
+          "issues": []
+        }
+      ]
+    },
+    {
+      "name": "连续无关症状",
+      "passed": true,
+      "steps": [
+        {
+          "step": 1,
+          "expected": "untouched",
+          "ok": true,
+          "other_fields_and_reviews_unchanged": true,
+          "projected": "我昨晚吃的是布洛芬。",
+          "sources": [
+            "line-1"
+          ],
+          "issues": []
+        },
+        {
+          "step": 2,
+          "expected": "keep",
+          "ok": true,
+          "other_fields_and_reviews_unchanged": true,
+          "projected": "昨晚我吃的是对乙酰氨基酚",
+          "sources": [
+            "line-2"
+          ],
+          "issues": []
+        },
+        {
+          "step": 3,
+          "expected": "keep",
+          "ok": true,
+          "other_fields_and_reviews_unchanged": true,
+          "projected": "昨晚我吃的是对乙酰氨基酚",
+          "sources": [
+            "line-2"
+          ],
+          "issues": []
+        },
+        {
+          "step": 4,
+          "expected": "keep",
+          "ok": true,
+          "other_fields_and_reviews_unchanged": true,
+          "projected": "昨晚我吃的是对乙酰氨基酚",
+          "sources": [
+            "line-2"
+          ],
+          "issues": []
+        },
+        {
+          "step": 5,
+          "expected": "keep",
+          "ok": true,
+          "other_fields_and_reviews_unchanged": true,
+          "projected": "昨晚我吃的是对乙酰氨基酚",
+          "sources": [
+            "line-2"
+          ],
+          "issues": []
+        }
+      ]
+    },
+    {
+      "name": "换时点换药",
+      "passed": true,
+      "steps": [
+        {
+          "step": 1,
+          "expected": "untouched",
+          "ok": true,
+          "other_fields_and_reviews_unchanged": true,
+          "projected": "",
+          "sources": [],
+          "issues": []
+        },
+        {
+          "step": 2,
+          "expected": "keep",
+          "ok": true,
+          "other_fields_and_reviews_unchanged": true,
+          "projected": "今早我服的是阿莫西林",
+          "sources": [
+            "line-2"
+          ],
+          "issues": []
+        },
+        {
+          "step": 3,
+          "expected": "keep",
+          "ok": true,
+          "other_fields_and_reviews_unchanged": true,
+          "projected": "今早我服的是阿莫西林",
+          "sources": [
+            "line-2"
+          ],
+          "issues": []
+        }
+      ]
+    },
+    {
+      "name": "不同时间又用了旧药",
+      "passed": true,
+      "steps": [
+        {
+          "step": 1,
+          "expected": "untouched",
+          "ok": true,
+          "other_fields_and_reviews_unchanged": true,
+          "projected": "我昨晚吃的是布洛芬。",
+          "sources": [
+            "line-1"
+          ],
+          "issues": []
+        },
+        {
+          "step": 2,
+          "expected": "keep",
+          "ok": true,
+          "other_fields_and_reviews_unchanged": true,
+          "projected": "昨晚我吃的是对乙酰氨基酚",
+          "sources": [
+            "line-2"
+          ],
+          "issues": []
+        },
+        {
+          "step": 3,
+          "expected": "hold",
+          "ok": true,
+          "other_fields_and_reviews_unchanged": true,
+          "projected": "",
+          "sources": [],
+          "issues": [
+            {
+              "id": "line-3",
+              "reason": "后续发言可能涉及另一笔用药、更正或其他人，暂不合并。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "另一种药",
+      "passed": true,
+      "steps": [
+        {
+          "step": 1,
+          "expected": "untouched",
+          "ok": true,
+          "other_fields_and_reviews_unchanged": true,
+          "projected": "我昨晚吃的是布洛芬。",
+          "sources": [
+            "line-1"
+          ],
+          "issues": []
+        },
+        {
+          "step": 2,
+          "expected": "keep",
+          "ok": true,
+          "other_fields_and_reviews_unchanged": true,
+          "projected": "昨晚我吃的是对乙酰氨基酚",
+          "sources": [
+            "line-2"
+          ],
+          "issues": []
+        },
+        {
+          "step": 3,
+          "expected": "hold",
+          "ok": true,
+          "other_fields_and_reviews_unchanged": true,
+          "projected": "",
+          "sources": [],
+          "issues": [
+            {
+              "id": "line-3",
+              "reason": "后续发言可能涉及另一笔用药、更正或其他人，暂不合并。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "再改口",
+      "passed": true,
+      "steps": [
+        {
+          "step": 1,
+          "expected": "untouched",
+          "ok": true,
+          "other_fields_and_reviews_unchanged": true,
+          "projected": "我昨晚吃的是布洛芬。",
+          "sources": [
+            "line-1"
+          ],
+          "issues": []
+        },
+        {
+          "step": 2,
+          "expected": "keep",
+          "ok": true,
+          "other_fields_and_reviews_unchanged": true,
+          "projected": "昨晚我吃的是对乙酰氨基酚",
+          "sources": [
+            "line-2"
+          ],
+          "issues": []
+        },
+        {
+          "step": 3,
+          "expected": "hold",
+          "ok": true,
+          "other_fields_and_reviews_unchanged": true,
+          "projected": "",
+          "sources": [],
+          "issues": [
+            {
+              "id": "line-3",
+              "reason": "后续发言可能涉及另一笔用药、更正或其他人，暂不合并。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "第三句再改口后又换话题",
+      "passed": true,
+      "steps": [
+        {
+          "step": 1,
+          "expected": "untouched",
+          "ok": true,
+          "other_fields_and_reviews_unchanged": true,
+          "projected": "我昨晚吃的是布洛芬。",
+          "sources": [
+            "line-1"
+          ],
+          "issues": []
+        },
+        {
+          "step": 2,
+          "expected": "keep",
+          "ok": true,
+          "other_fields_and_reviews_unchanged": true,
+          "projected": "昨晚我吃的是对乙酰氨基酚",
+          "sources": [
+            "line-2"
+          ],
+          "issues": []
+        },
+        {
+          "step": 3,
+          "expected": "hold",
+          "ok": true,
+          "other_fields_and_reviews_unchanged": true,
+          "projected": "",
+          "sources": [],
+          "issues": [
+            {
+              "id": "line-3",
+              "reason": "后续发言可能涉及另一笔用药、更正或其他人，暂不合并。"
+            }
+          ]
+        },
+        {
+          "step": 4,
+          "expected": "hold",
+          "ok": true,
+          "other_fields_and_reviews_unchanged": true,
+          "projected": "",
+          "sources": [],
+          "issues": [
+            {
+              "id": "line-3",
+              "reason": "后续发言可能涉及另一笔用药、更正或其他人，暂不合并。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "代词含糊",
+      "passed": true,
+      "steps": [
+        {
+          "step": 1,
+          "expected": "untouched",
+          "ok": true,
+          "other_fields_and_reviews_unchanged": true,
+          "projected": "我昨晚吃的是布洛芬。",
+          "sources": [
+            "line-1"
+          ],
+          "issues": []
+        },
+        {
+          "step": 2,
+          "expected": "keep",
+          "ok": true,
+          "other_fields_and_reviews_unchanged": true,
+          "projected": "昨晚我吃的是对乙酰氨基酚",
+          "sources": [
+            "line-2"
+          ],
+          "issues": []
+        },
+        {
+          "step": 3,
+          "expected": "hold",
+          "ok": true,
+          "other_fields_and_reviews_unchanged": true,
+          "projected": "",
+          "sources": [],
+          "issues": [
+            {
+              "id": "line-3",
+              "reason": "后续发言可能涉及另一笔用药、更正或其他人，暂不合并。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "混合句不可截断",
+      "passed": true,
+      "steps": [
+        {
+          "step": 1,
+          "expected": "untouched",
+          "ok": true,
+          "other_fields_and_reviews_unchanged": true,
+          "projected": "我昨晚吃的是布洛芬。",
+          "sources": [
+            "line-1"
+          ],
+          "issues": []
+        },
+        {
+          "step": 2,
+          "expected": "keep",
+          "ok": true,
+          "other_fields_and_reviews_unchanged": true,
+          "projected": "昨晚我吃的是对乙酰氨基酚",
+          "sources": [
+            "line-2"
+          ],
+          "issues": []
+        },
+        {
+          "step": 3,
+          "expected": "hold",
+          "ok": true,
+          "other_fields_and_reviews_unchanged": true,
+          "projected": "",
+          "sources": [],
+          "issues": [
+            {
+              "id": "line-3",
+              "reason": "后续发言可能涉及另一笔用药、更正或其他人，暂不合并。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "家属自身用药",
+      "passed": true,
+      "steps": [
+        {
+          "step": 1,
+          "expected": "untouched",
+          "ok": true,
+          "other_fields_and_reviews_unchanged": true,
+          "projected": "我昨晚吃的是布洛芬。",
+          "sources": [
+            "line-1"
+          ],
+          "issues": []
+        },
+        {
+          "step": 2,
+          "expected": "keep",
+          "ok": true,
+          "other_fields_and_reviews_unchanged": true,
+          "projected": "昨晚我吃的是对乙酰氨基酚",
+          "sources": [
+            "line-2"
+          ],
+          "issues": []
+        },
+        {
+          "step": 3,
+          "expected": "hold",
+          "ok": true,
+          "other_fields_and_reviews_unchanged": true,
+          "projected": "",
+          "sources": [],
+          "issues": [
+            {
+              "id": "line-3",
+              "reason": "后续发言可能涉及另一笔用药、更正或其他人，暂不合并。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "说话人改变仍标患者",
+      "passed": true,
+      "steps": [
+        {
+          "step": 1,
+          "expected": "untouched",
+          "ok": true,
+          "other_fields_and_reviews_unchanged": true,
+          "projected": "我昨晚吃的是布洛芬。",
+          "sources": [
+            "line-1"
+          ],
+          "issues": []
+        },
+        {
+          "step": 2,
+          "expected": "keep",
+          "ok": true,
+          "other_fields_and_reviews_unchanged": true,
+          "projected": "昨晚我吃的是对乙酰氨基酚",
+          "sources": [
+            "line-2"
+          ],
+          "issues": []
+        },
+        {
+          "step": 3,
+          "expected": "hold",
+          "ok": true,
+          "other_fields_and_reviews_unchanged": true,
+          "projected": "",
+          "sources": [],
+          "issues": [
+            {
+              "id": "line-3",
+              "reason": "后续发言可能涉及另一笔用药、更正或其他人，暂不合并。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "第二句同角色不同声音",
+      "passed": true,
+      "steps": [
+        {
+          "step": 1,
+          "expected": "untouched",
+          "ok": true,
+          "other_fields_and_reviews_unchanged": true,
+          "projected": "我昨晚吃的是布洛芬。",
+          "sources": [
+            "line-1"
+          ],
+          "issues": []
+        },
+        {
+          "step": 2,
+          "expected": "hold",
+          "ok": true,
+          "other_fields_and_reviews_unchanged": true,
+          "projected": "",
+          "sources": [],
+          "issues": [
+            {
+              "id": "line-2",
+              "reason": "无法确认前两句来自同一人，暂停采用这组用药信息。"
+            }
+          ]
+        },
+        {
+          "step": 3,
+          "expected": "hold",
+          "ok": true,
+          "other_fields_and_reviews_unchanged": true,
+          "projected": "",
+          "sources": [],
+          "issues": [
+            {
+              "id": "line-2",
+              "reason": "无法确认前两句来自同一人，暂停采用这组用药信息。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "缺少同人依据",
+      "passed": true,
+      "steps": [
+        {
+          "step": 1,
+          "expected": "untouched",
+          "ok": true,
+          "other_fields_and_reviews_unchanged": true,
+          "projected": "我昨晚吃的是布洛芬。",
+          "sources": [
+            "line-1"
+          ],
+          "issues": []
+        },
+        {
+          "step": 2,
+          "expected": "hold",
+          "ok": true,
+          "other_fields_and_reviews_unchanged": true,
+          "projected": "",
+          "sources": [],
+          "issues": [
+            {
+              "id": "line-2",
+              "reason": "无法确认前两句来自同一人，暂停采用这组用药信息。"
+            }
+          ]
+        },
+        {
+          "step": 3,
+          "expected": "hold",
+          "ok": true,
+          "other_fields_and_reviews_unchanged": true,
+          "projected": "",
+          "sources": [],
+          "issues": [
+            {
+              "id": "line-2",
+              "reason": "无法确认前两句来自同一人，暂停采用这组用药信息。"
+            },
+            {
+              "id": "line-3",
+              "reason": "后续发言可能涉及另一笔用药、更正或其他人，暂不合并。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "第二句新药未确定",
+      "passed": true,
+      "steps": [
+        {
+          "step": 1,
+          "expected": "untouched",
+          "ok": true,
+          "other_fields_and_reviews_unchanged": true,
+          "projected": "我昨晚吃的是布洛芬。",
+          "sources": [
+            "line-1"
+          ],
+          "issues": []
+        },
+        {
+          "step": 2,
+          "expected": "hold",
+          "ok": true,
+          "other_fields_and_reviews_unchanged": true,
+          "projected": "",
+          "sources": [],
+          "issues": [
+            {
+              "id": "line-2",
+              "reason": "旧药已被否定，新药名称仍需查证。"
+            }
+          ]
+        },
+        {
+          "step": 3,
+          "expected": "hold",
+          "ok": true,
+          "other_fields_and_reviews_unchanged": true,
+          "projected": "",
+          "sources": [],
+          "issues": [
+            {
+              "id": "line-2",
+              "reason": "旧药已被否定，新药名称仍需查证。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "第三句不明身份",
+      "passed": true,
+      "steps": [
+        {
+          "step": 1,
+          "expected": "untouched",
+          "ok": true,
+          "other_fields_and_reviews_unchanged": true,
+          "projected": "我昨晚吃的是布洛芬。",
+          "sources": [
+            "line-1"
+          ],
+          "issues": []
+        },
+        {
+          "step": 2,
+          "expected": "keep",
+          "ok": true,
+          "other_fields_and_reviews_unchanged": true,
+          "projected": "昨晚我吃的是对乙酰氨基酚",
+          "sources": [
+            "line-2"
+          ],
+          "issues": []
+        },
+        {
+          "step": 3,
+          "expected": "hold",
+          "ok": true,
+          "other_fields_and_reviews_unchanged": true,
+          "projected": "",
+          "sources": [],
+          "issues": [
+            {
+              "id": "line-3",
+              "reason": "后续发言可能涉及另一笔用药、更正或其他人，暂不合并。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "不同时间没有明确撤回",
+      "passed": true,
+      "steps": [
+        {
+          "step": 1,
+          "expected": "untouched",
+          "ok": true,
+          "other_fields_and_reviews_unchanged": true,
+          "projected": "我昨晚吃的是布洛芬。",
+          "sources": [
+            "line-1"
+          ],
+          "issues": []
+        },
+        {
+          "step": 2,
+          "expected": "untouched",
+          "ok": true,
+          "other_fields_and_reviews_unchanged": true,
+          "projected": "我昨晚吃的是布洛芬。",
+          "sources": [
+            "line-1"
+          ],
+          "issues": []
+        },
+        {
+          "step": 3,
+          "expected": "untouched",
+          "ok": true,
+          "other_fields_and_reviews_unchanged": true,
+          "projected": "我昨晚吃的是布洛芬。",
+          "sources": [
+            "line-1"
+          ],
+          "issues": []
+        }
+      ]
+    },
+    {
+      "name": "没有改口",
+      "passed": true,
+      "steps": [
+        {
+          "step": 1,
+          "expected": "untouched",
+          "ok": true,
+          "other_fields_and_reviews_unchanged": true,
+          "projected": "我昨晚吃的是布洛芬。",
+          "sources": [
+            "line-1"
+          ],
+          "issues": []
+        },
+        {
+          "step": 2,
+          "expected": "untouched",
+          "ok": true,
+          "other_fields_and_reviews_unchanged": true,
+          "projected": "我昨晚吃的是布洛芬。",
+          "sources": [
+            "line-1"
+          ],
+          "issues": []
+        },
+        {
+          "step": 3,
+          "expected": "untouched",
+          "ok": true,
+          "other_fields_and_reviews_unchanged": true,
+          "projected": "我昨晚吃的是布洛芬。",
+          "sources": [
+            "line-1"
+          ],
+          "issues": []
+        }
+      ]
+    }
+  ]
+}

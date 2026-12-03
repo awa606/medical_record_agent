@@ -1,0 +1,183 @@
+{
+  "sources": [
+    {
+      "id": "F",
+      "title": "流行性感冒诊疗方案",
+      "edition": "2025年版",
+      "pages": 18,
+      "sha256": "d19f8cba72af08fd11fe17c0d6c3614c9aaac8d8c77fa803e7e9b999abea1125",
+      "scope": "通用章节可导航，重型标准需区分成人和儿童。高危段的年龄条件只属于该条。",
+      "gap": "与2020版分开。跨页条目须连读，未索引治疗及院感章节。",
+      "url": "https://www.nhc.gov.cn/ylyjs/zcwj/202501/f8fcecca59a048bebc4a71847ce57594/files/1741764832851_94226.pdf",
+      "host": "国家卫生健康委员会官网",
+      "checked": "2026-12-03",
+      "active": false,
+      "rights": "公开可读。未核得全文再分发或商用授权，仅提供自写定位说明和官网链接。"
+    },
+    {
+      "id": "P",
+      "title": "百日咳诊疗方案",
+      "edition": "2023年版",
+      "pages": 11,
+      "sha256": "be4f6cc5afedb03143b3e76c3303931b7e24428c08088d34fd7420b98ce30adf",
+      "scope": "包含婴儿、青少年及成人。婴儿专段不可外推。",
+      "gap": "仅导航症状、检验、诊断区分，不覆盖预防、治疗或最新修订判定。",
+      "url": "https://www.nhc.gov.cn/wjw/c100378/202312/c946629db4454bc3a0766adef06306b7/files/1734003068417_92469.pdf",
+      "host": "国家卫生健康委员会官网",
+      "checked": "2026-12-03",
+      "active": false,
+      "rights": "公开可读。未核得全文再分发或商用授权，仅提供自写定位说明和官网链接。"
+    },
+    {
+      "id": "A",
+      "title": "儿童腺病毒肺炎诊疗规范",
+      "edition": "2019年版",
+      "pages": 20,
+      "sha256": "d15e8844c3ebaaff6c35000acccdd9d869c6d83830f13b365955008fda533366",
+      "scope": "仅儿科。6个月至5岁是多发描述，不能据此排除其他儿童或放宽至成人。年龄或儿科归属不明先不匹配。",
+      "gap": "历史版本，需核医学时效。仅选儿科章节，未覆盖治疗和随访。",
+      "url": "https://www.nhc.gov.cn/cms-search/downFiles/fb14721f733140ab8a37b37f245137fc.pdf",
+      "host": "国家卫生健康委员会官网",
+      "checked": "2026-12-03",
+      "active": false,
+      "rights": "公开可读。未核得全文再分发或商用授权，仅提供自写定位说明和官网链接。"
+    }
+  ],
+  "cards": [
+    {
+      "id": "F1",
+      "source": "F",
+      "scope": "all",
+      "pages": "3",
+      "section": "四（一）",
+      "note": "流感早期表现与不同人群的症状描述。查起病时发热、头痛及儿童消化道表现。",
+      "link": "https://www.nhc.gov.cn/ylyjs/zcwj/202501/f8fcecca59a048bebc4a71847ce57594/files/1741764832851_94226.pdf#page=3"
+    },
+    {
+      "id": "F2",
+      "source": "F",
+      "scope": "all",
+      "pages": "4-5",
+      "section": "五（二）",
+      "note": "流感病原学检查。抗原结果解释跨页，核酸检测另列。",
+      "link": "https://www.nhc.gov.cn/ylyjs/zcwj/202501/f8fcecca59a048bebc4a71847ce57594/files/1741764832851_94226.pdf#page=4"
+    },
+    {
+      "id": "F3",
+      "source": "F",
+      "scope": "adult",
+      "pages": "6-7",
+      "section": "七（三）1",
+      "note": "成人重型分型，呼吸频率及氧合相关条件跨页。",
+      "link": "https://www.nhc.gov.cn/ylyjs/zcwj/202501/f8fcecca59a048bebc4a71847ce57594/files/1741764832851_94226.pdf#page=6"
+    },
+    {
+      "id": "F4",
+      "source": "F",
+      "scope": "child",
+      "pages": "7",
+      "section": "七（三）2",
+      "note": "儿童重型分型，按年龄核对呼吸频率和持续高热等条件。",
+      "link": "https://www.nhc.gov.cn/ylyjs/zcwj/202501/f8fcecca59a048bebc4a71847ce57594/files/1741764832851_94226.pdf#page=7"
+    },
+    {
+      "id": "F5",
+      "source": "F",
+      "scope": "all",
+      "pages": "7-8",
+      "section": "八",
+      "note": "重型或危重型高危人群。年龄条目含未满5岁和年满65岁，列表还含其他情况。高危与已达重型应分读。",
+      "link": "https://www.nhc.gov.cn/ylyjs/zcwj/202501/f8fcecca59a048bebc4a71847ce57594/files/1741764832851_94226.pdf#page=7"
+    },
+    {
+      "id": "F6",
+      "source": "F",
+      "scope": "all",
+      "pages": "8",
+      "section": "九",
+      "note": "鉴别诊断涉及普通感冒、新冠和其他下呼吸道感染。",
+      "link": "https://www.nhc.gov.cn/ylyjs/zcwj/202501/f8fcecca59a048bebc4a71847ce57594/files/1741764832851_94226.pdf#page=8"
+    },
+    {
+      "id": "P1",
+      "source": "P",
+      "scope": "all",
+      "pages": "3",
+      "section": "五（一）",
+      "note": "百日咳早期卡他期与起初鼻咽部表现。",
+      "link": "https://www.nhc.gov.cn/wjw/c100378/202312/c946629db4454bc3a0766adef06306b7/files/1734003068417_92469.pdf#page=3"
+    },
+    {
+      "id": "P2",
+      "source": "P",
+      "scope": "all",
+      "pages": "3-4",
+      "section": "五（二）",
+      "note": "痉咳期发作过程、夜间表现与咳后呕吐跨页，另有青少年及成人表现。",
+      "link": "https://www.nhc.gov.cn/wjw/c100378/202312/c946629db4454bc3a0766adef06306b7/files/1734003068417_92469.pdf#page=3"
+    },
+    {
+      "id": "P3",
+      "source": "P",
+      "scope": "infant_lt6m",
+      "pages": "4",
+      "section": "五（二）婴儿段",
+      "note": "百日咳新生儿及未满6月龄婴儿的呼吸暂停等表现。仅定位这个年龄段。",
+      "link": "https://www.nhc.gov.cn/wjw/c100378/202312/c946629db4454bc3a0766adef06306b7/files/1734003068417_92469.pdf#page=4"
+    },
+    {
+      "id": "P4",
+      "source": "P",
+      "scope": "all",
+      "pages": "5",
+      "section": "六（二）",
+      "note": "百日咳病原学检测、血清学检查及结果解释。",
+      "link": "https://www.nhc.gov.cn/wjw/c100378/202312/c946629db4454bc3a0766adef06306b7/files/1734003068417_92469.pdf#page=5"
+    },
+    {
+      "id": "P5",
+      "source": "P",
+      "scope": "all",
+      "pages": "6-7",
+      "section": "八",
+      "note": "百日咳样综合征、其他慢性咳嗽的鉴别。",
+      "link": "https://www.nhc.gov.cn/wjw/c100378/202312/c946629db4454bc3a0766adef06306b7/files/1734003068417_92469.pdf#page=6"
+    },
+    {
+      "id": "A1",
+      "source": "A",
+      "scope": "child",
+      "pages": "3",
+      "section": "四（一）",
+      "note": "儿童腺病毒肺炎起病发热、咳嗽、喘息与体征描述。",
+      "link": "https://www.nhc.gov.cn/cms-search/downFiles/fb14721f733140ab8a37b37f245137fc.pdf#page=3"
+    },
+    {
+      "id": "A2",
+      "source": "A",
+      "scope": "child",
+      "pages": "6-7",
+      "section": "四（四）",
+      "note": "儿科胸部影像学表现，含胸片与CT所见。",
+      "link": "https://www.nhc.gov.cn/cms-search/downFiles/fb14721f733140ab8a37b37f245137fc.pdf#page=6"
+    },
+    {
+      "id": "A3",
+      "source": "A",
+      "scope": "child",
+      "pages": "7-8",
+      "section": "五（一）",
+      "note": "早期识别重症病例的临床特征、影像和实验室线索。",
+      "link": "https://www.nhc.gov.cn/cms-search/downFiles/fb14721f733140ab8a37b37f245137fc.pdf#page=7"
+    },
+    {
+      "id": "A4",
+      "source": "A",
+      "scope": "child",
+      "pages": "8",
+      "section": "六",
+      "note": "与细菌性肺炎和肺炎支原体肺炎的鉴别。",
+      "link": "https://www.nhc.gov.cn/cms-search/downFiles/fb14721f733140ab8a37b37f245137fc.pdf#page=8"
+    }
+  ]
+}

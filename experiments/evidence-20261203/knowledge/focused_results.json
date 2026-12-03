@@ -1,0 +1,324 @@
+{
+  "sha256": {
+    "catalog.json": "5ae8c9f6327399deda800f08396febd3c360b1622fa3ededd3fc10cedf59445d",
+    "queries.json": "250dbfbd112f2edd391ee07059afe696998e0920968f809b1baf4e130aaae836",
+    "challenge.json": "e884808c8a5f1eea9aa7fc4c9843de5c1e74b4f0e6df166269b942f1b6ee02be",
+    "compare.py": "9a164a832d743b655006be4d1243a1bd7bd4c1a3f6ffc88f9c787882e28a9984",
+    "focused.py": "afb57a10e57395cf5e50a7781a71f05d116d4a825e8143018dc8861cc5a8ccfd"
+  },
+  "queries.json": {
+    "answerable": 18,
+    "top1": 18,
+    "top5": 18,
+    "strict": 16,
+    "unanswerable": 6,
+    "empty": 6,
+    "rows": [
+      {
+        "id": "D1",
+        "target": "F2",
+        "returned": [
+          "F2"
+        ],
+        "rank": 1,
+        "excluded": []
+      },
+      {
+        "id": "D2",
+        "target": "F6",
+        "returned": [
+          "F6"
+        ],
+        "rank": 1,
+        "excluded": []
+      },
+      {
+        "id": "D3",
+        "target": "P4",
+        "returned": [
+          "P4"
+        ],
+        "rank": 1,
+        "excluded": []
+      },
+      {
+        "id": "D4",
+        "target": "A2",
+        "returned": [
+          "A2",
+          "A3",
+          "A1"
+        ],
+        "rank": 1,
+        "excluded": [
+          "A1"
+        ]
+      },
+      {
+        "id": "D5",
+        "target": "A4",
+        "returned": [
+          "A4",
+          "A1"
+        ],
+        "rank": 1,
+        "excluded": []
+      },
+      {
+        "id": "D6",
+        "target": "P1",
+        "returned": [
+          "P1"
+        ],
+        "rank": 1,
+        "excluded": []
+      },
+      {
+        "id": "S1",
+        "target": "F1",
+        "returned": [
+          "F1"
+        ],
+        "rank": 1,
+        "excluded": []
+      },
+      {
+        "id": "S2",
+        "target": "P2",
+        "returned": [
+          "P2"
+        ],
+        "rank": 1,
+        "excluded": []
+      },
+      {
+        "id": "S3",
+        "target": "A2",
+        "returned": [
+          "A2",
+          "A3"
+        ],
+        "rank": 1,
+        "excluded": []
+      },
+      {
+        "id": "S4",
+        "target": "P5",
+        "returned": [
+          "P5"
+        ],
+        "rank": 1,
+        "excluded": []
+      },
+      {
+        "id": "S5",
+        "target": "A3",
+        "returned": [
+          "A3"
+        ],
+        "rank": 1,
+        "excluded": []
+      },
+      {
+        "id": "S6",
+        "target": "F5",
+        "returned": [
+          "F5",
+          "F1"
+        ],
+        "rank": 1,
+        "excluded": []
+      },
+      {
+        "id": "B1",
+        "target": "F3",
+        "returned": [
+          "F3",
+          "F5",
+          "F6"
+        ],
+        "rank": 1,
+        "excluded": []
+      },
+      {
+        "id": "B2",
+        "target": "F4",
+        "returned": [
+          "F4",
+          "F5",
+          "F6"
+        ],
+        "rank": 1,
+        "excluded": []
+      },
+      {
+        "id": "B3",
+        "target": "P3",
+        "returned": [
+          "P3"
+        ],
+        "rank": 1,
+        "excluded": []
+      },
+      {
+        "id": "B4",
+        "target": "A1",
+        "returned": [
+          "A1",
+          "A3",
+          "A2"
+        ],
+        "rank": 1,
+        "excluded": [
+          "A2"
+        ]
+      },
+      {
+        "id": "B5",
+        "target": "F5",
+        "returned": [
+          "F5",
+          "F1"
+        ],
+        "rank": 1,
+        "excluded": []
+      },
+      {
+        "id": "B6",
+        "target": "F5",
+        "returned": [
+          "F5",
+          "F1",
+          "F4"
+        ],
+        "rank": 1,
+        "excluded": []
+      },
+      {
+        "id": "N1",
+        "target": null,
+        "returned": [],
+        "rank": null,
+        "excluded": []
+      },
+      {
+        "id": "N2",
+        "target": null,
+        "returned": [],
+        "rank": null,
+        "excluded": []
+      },
+      {
+        "id": "N3",
+        "target": null,
+        "returned": [],
+        "rank": null,
+        "excluded": []
+      },
+      {
+        "id": "N4",
+        "target": null,
+        "returned": [],
+        "rank": null,
+        "excluded": []
+      },
+      {
+        "id": "N5",
+        "target": null,
+        "returned": [],
+        "rank": null,
+        "excluded": []
+      },
+      {
+        "id": "N6",
+        "target": null,
+        "returned": [],
+        "rank": null,
+        "excluded": []
+      }
+    ]
+  },
+  "challenge.json": {
+    "answerable": 4,
+    "top1": 3,
+    "top5": 3,
+    "strict": 3,
+    "unanswerable": 4,
+    "empty": 2,
+    "rows": [
+      {
+        "id": "X1",
+        "target": "P4",
+        "returned": [
+          "P4"
+        ],
+        "rank": 1,
+        "excluded": []
+      },
+      {
+        "id": "X2",
+        "target": "F4",
+        "returned": [],
+        "rank": null,
+        "excluded": []
+      },
+      {
+        "id": "X3",
+        "target": "A2",
+        "returned": [
+          "A2",
+          "A3"
+        ],
+        "rank": 1,
+        "excluded": []
+      },
+      {
+        "id": "X4",
+        "target": "F2",
+        "returned": [
+          "F2"
+        ],
+        "rank": 1,
+        "excluded": []
+      },
+      {
+        "id": "X5",
+        "target": null,
+        "returned": [
+          "F3"
+        ],
+        "rank": null,
+        "excluded": [
+          "F3"
+        ]
+      },
+      {
+        "id": "X6",
+        "target": null,
+        "returned": [],
+        "rank": null,
+        "excluded": []
+      },
+      {
+        "id": "X7",
+        "target": null,
+        "returned": [
+          "P1",
+          "P2"
+        ],
+        "rank": null,
+        "excluded": [
+          "P1",
+          "P2"
+        ]
+      },
+      {
+        "id": "X8",
+        "target": null,
+        "returned": [],
+        "rank": null,
+        "excluded": []
+      }
+    ]
+  }
+}

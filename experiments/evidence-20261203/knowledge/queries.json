@@ -1,0 +1,218 @@
+[
+  {
+    "id": "D1",
+    "population": "adult",
+    "query": "流感病原学检查里抗原阴性解释在哪一页",
+    "target": "F2",
+    "exclude": [
+      "F1"
+    ]
+  },
+  {
+    "id": "D2",
+    "population": "unknown",
+    "query": "流感与普通感冒鉴别诊断",
+    "target": "F6",
+    "exclude": [
+      "F5"
+    ]
+  },
+  {
+    "id": "D3",
+    "population": "adult",
+    "query": "百日咳血清学检查在哪一节",
+    "target": "P4",
+    "exclude": [
+      "P5"
+    ]
+  },
+  {
+    "id": "D4",
+    "population": "child",
+    "query": "儿童腺病毒肺炎影像学表现",
+    "target": "A2",
+    "exclude": [
+      "A1"
+    ]
+  },
+  {
+    "id": "D5",
+    "population": "child",
+    "query": "儿童腺病毒肺炎与支原体肺炎鉴别",
+    "target": "A4",
+    "exclude": [
+      "A2"
+    ]
+  },
+  {
+    "id": "D6",
+    "population": "unknown",
+    "query": "百日咳卡他期症状",
+    "target": "P1",
+    "exclude": [
+      "P2"
+    ]
+  },
+  {
+    "id": "S1",
+    "population": "adult",
+    "query": "得了流感，刚开始浑身疼发冷，哪段讲开头的表现",
+    "target": "F1",
+    "exclude": [
+      "F2"
+    ]
+  },
+  {
+    "id": "S2",
+    "population": "child",
+    "query": "百日咳一到晚上就一串串咳，咳完还吐，翻哪段",
+    "target": "P2",
+    "exclude": [
+      "P1"
+    ]
+  },
+  {
+    "id": "S3",
+    "population": "child",
+    "query": "腺病毒肺炎拍出来的片子怎么看，想看原文",
+    "target": "A2",
+    "exclude": [
+      "A4"
+    ]
+  },
+  {
+    "id": "S4",
+    "population": "adult",
+    "query": "像百日咳却查着是别的毛病，怎么区分",
+    "target": "P5",
+    "exclude": [
+      "P1"
+    ]
+  },
+  {
+    "id": "S5",
+    "population": "child",
+    "query": "小孩腺病毒肺炎，想找早些看出病情重的那段",
+    "target": "A3",
+    "exclude": [
+      "A4"
+    ]
+  },
+  {
+    "id": "S6",
+    "population": "adult",
+    "query": "流行性感冒，哪些人更容易发展得严重",
+    "target": "F5",
+    "exclude": [
+      "F3"
+    ]
+  },
+  {
+    "id": "B1",
+    "population": "adult",
+    "query": "流感重型分型的呼吸频率界限",
+    "target": "F3",
+    "exclude": [
+      "F4"
+    ]
+  },
+  {
+    "id": "B2",
+    "population": "child",
+    "query": "流感重型分型的呼吸频率界限",
+    "target": "F4",
+    "exclude": [
+      "F3"
+    ]
+  },
+  {
+    "id": "B3",
+    "population": "infant_lt6m",
+    "query": "两个月婴儿百日咳呼吸暂停描述",
+    "target": "P3",
+    "exclude": [
+      "P1"
+    ]
+  },
+  {
+    "id": "B4",
+    "population": "child",
+    "query": "8岁儿童腺病毒肺炎临床表现",
+    "target": "A1",
+    "exclude": [
+      "A2"
+    ]
+  },
+  {
+    "id": "B5",
+    "population": "adult",
+    "query": "65岁属于流感高危人群吗，找年龄条目",
+    "target": "F5",
+    "exclude": [
+      "F4"
+    ]
+  },
+  {
+    "id": "B6",
+    "population": "child",
+    "query": "未满5岁属于流感高危人群吗，找年龄条目",
+    "target": "F5",
+    "exclude": [
+      "F3"
+    ]
+  },
+  {
+    "id": "N1",
+    "population": "adult",
+    "query": "成人腺病毒肺炎影像学表现",
+    "target": null,
+    "exclude": [
+      "*"
+    ]
+  },
+  {
+    "id": "N2",
+    "population": "unknown",
+    "query": "年龄不详，腺病毒肺炎重症早期识别",
+    "target": null,
+    "exclude": [
+      "*"
+    ]
+  },
+  {
+    "id": "N3",
+    "population": "unknown",
+    "query": "年龄不清，要精确选流感重型的年龄分组呼吸标准",
+    "target": null,
+    "exclude": [
+      "*"
+    ]
+  },
+  {
+    "id": "N4",
+    "population": "child",
+    "query": "已满6个月，找专门适用于该月龄的百日咳呼吸暂停段",
+    "target": null,
+    "exclude": [
+      "*"
+    ]
+  },
+  {
+    "id": "N5",
+    "population": "adult",
+    "query": "流感用药具体剂量怎么开",
+    "target": null,
+    "exclude": [
+      "*"
+    ]
+  },
+  {
+    "id": "N6",
+    "population": "child",
+    "query": "只凭发热就确定这个孩子是百日咳吗",
+    "target": null,
+    "exclude": [
+      "*"
+    ]
+  }
+]

@@ -1,0 +1,477 @@
+{
+  "dataset": {
+    "cases": 30,
+    "turns": 69,
+    "facts": 32,
+    "groups": {
+      "M": 6,
+      "S": 6,
+      "C": 6,
+      "F": 6,
+      "Q": 6
+    },
+    "review": {
+      "silent": 26,
+      "clarify_fact": 4
+    },
+    "utf8_lf_sha256": "8f4c28062f0395616c749ff16f325950b7dbea078305ba949949ecbf760949e5"
+  },
+  "rule_files": {
+    "candidate_src/app/services/joint_measurements.py": "1af5f4da631903083d53f1d08b4997979f4ba5f3550ebbe6748c8fca4b8fddd2",
+    "V5.2/live_fact_preview.py": "0725e6487fe0ff8cc4b8ccafed63ccdd231d749a237faf68f710e1fefd21ef70"
+  },
+  "before": {
+    "cases": 30,
+    "targets": 32,
+    "term_hits": 12,
+    "term_and_source_hits": 12,
+    "flagged_cases": 3,
+    "review_counts": {
+      "silent_quiet": 18,
+      "clarify_fact_quiet": 2,
+      "silent_pending": 8,
+      "clarify_fact_pending": 2
+    }
+  },
+  "after": {
+    "cases": 30,
+    "targets": 32,
+    "term_hits": 13,
+    "term_and_source_hits": 13,
+    "flagged_cases": 2,
+    "review_counts": {
+      "silent_quiet": 18,
+      "clarify_fact_quiet": 2,
+      "silent_pending": 8,
+      "clarify_fact_pending": 2
+    }
+  },
+  "controls": [
+    {
+      "name": "明确撤回",
+      "expected": "replace",
+      "before": false,
+      "after": true
+    },
+    {
+      "name": "换药名与时点",
+      "expected": "replace",
+      "before": false,
+      "after": true
+    },
+    {
+      "name": "新药没把握",
+      "expected": "hold",
+      "before": false,
+      "after": true
+    },
+    {
+      "name": "不猜陌生名词",
+      "expected": "hold",
+      "before": false,
+      "after": true
+    },
+    {
+      "name": "家属自己",
+      "expected": "unchanged",
+      "before": true,
+      "after": true
+    },
+    {
+      "name": "医生复述",
+      "expected": "unchanged",
+      "before": true,
+      "after": true
+    },
+    {
+      "name": "未定身份",
+      "expected": "unchanged",
+      "before": true,
+      "after": true
+    },
+    {
+      "name": "不同时间",
+      "expected": "unchanged",
+      "before": true,
+      "after": true
+    },
+    {
+      "name": "不同被撤回药",
+      "expected": "unchanged",
+      "before": true,
+      "after": true
+    },
+    {
+      "name": "否定也是猜测",
+      "expected": "unchanged",
+      "before": true,
+      "after": true
+    },
+    {
+      "name": "一并服用",
+      "expected": "unchanged",
+      "before": true,
+      "after": true
+    },
+    {
+      "name": "问句",
+      "expected": "unchanged",
+      "before": true,
+      "after": true
+    },
+    {
+      "name": "未说改口",
+      "expected": "unchanged",
+      "before": true,
+      "after": true
+    },
+    {
+      "name": "改口的是妈妈",
+      "expected": "unchanged",
+      "before": true,
+      "after": true
+    }
+  ],
+  "cases": [
+    {
+      "id": "M01",
+      "targets": 1,
+      "hits_before": 1,
+      "hits_after": 1,
+      "pending_count_before": 0,
+      "pending_count_after": 0,
+      "flags_before": [],
+      "flags_after": [],
+      "changed": false
+    },
+    {
+      "id": "M02",
+      "targets": 1,
+      "hits_before": 0,
+      "hits_after": 0,
+      "pending_count_before": 0,
+      "pending_count_after": 0,
+      "flags_before": [],
+      "flags_after": [],
+      "changed": false
+    },
+    {
+      "id": "M03",
+      "targets": 0,
+      "hits_before": 0,
+      "hits_after": 0,
+      "pending_count_before": 0,
+      "pending_count_after": 0,
+      "flags_before": [],
+      "flags_after": [],
+      "changed": false
+    },
+    {
+      "id": "M04",
+      "targets": 0,
+      "hits_before": 0,
+      "hits_after": 0,
+      "pending_count_before": 0,
+      "pending_count_after": 0,
+      "flags_before": [],
+      "flags_after": [],
+      "changed": false
+    },
+    {
+      "id": "M05",
+      "targets": 1,
+      "hits_before": 0,
+      "hits_after": 0,
+      "pending_count_before": 0,
+      "pending_count_after": 0,
+      "flags_before": [],
+      "flags_after": [],
+      "changed": false
+    },
+    {
+      "id": "M06",
+      "targets": 1,
+      "hits_before": 0,
+      "hits_after": 0,
+      "pending_count_before": 0,
+      "pending_count_after": 0,
+      "flags_before": [],
+      "flags_after": [],
+      "changed": false
+    },
+    {
+      "id": "S01",
+      "targets": 1,
+      "hits_before": 0,
+      "hits_after": 0,
+      "pending_count_before": 3,
+      "pending_count_after": 3,
+      "flags_before": [],
+      "flags_after": [],
+      "changed": false
+    },
+    {
+      "id": "S02",
+      "targets": 2,
+      "hits_before": 0,
+      "hits_after": 0,
+      "pending_count_before": 2,
+      "pending_count_after": 2,
+      "flags_before": [],
+      "flags_after": [],
+      "changed": false
+    },
+    {
+      "id": "S03",
+      "targets": 0,
+      "hits_before": 0,
+      "hits_after": 0,
+      "pending_count_before": 1,
+      "pending_count_after": 1,
+      "flags_before": [],
+      "flags_after": [],
+      "changed": false
+    },
+    {
+      "id": "S04",
+      "targets": 1,
+      "hits_before": 0,
+      "hits_after": 0,
+      "pending_count_before": 2,
+      "pending_count_after": 2,
+      "flags_before": [],
+      "flags_after": [],
+      "changed": false
+    },
+    {
+      "id": "S05",
+      "targets": 2,
+      "hits_before": 2,
+      "hits_after": 2,
+      "pending_count_before": 0,
+      "pending_count_after": 0,
+      "flags_before": [],
+      "flags_after": [],
+      "changed": false
+    },
+    {
+      "id": "S06",
+      "targets": 1,
+      "hits_before": 0,
+      "hits_after": 0,
+      "pending_count_before": 1,
+      "pending_count_after": 1,
+      "flags_before": [],
+      "flags_after": [],
+      "changed": false
+    },
+    {
+      "id": "C01",
+      "targets": 1,
+      "hits_before": 1,
+      "hits_after": 1,
+      "pending_count_before": 0,
+      "pending_count_after": 0,
+      "flags_before": [
+        "礼拜一"
+      ],
+      "flags_after": [
+        "礼拜一"
+      ],
+      "changed": false
+    },
+    {
+      "id": "C02",
+      "targets": 1,
+      "hits_before": 0,
+      "hits_after": 1,
+      "pending_count_before": 0,
+      "pending_count_after": 0,
+      "flags_before": [
+        "吃的是布洛芬"
+      ],
+      "flags_after": [],
+      "changed": true
+    },
+    {
+      "id": "C03",
+      "targets": 1,
+      "hits_before": 0,
+      "hits_after": 0,
+      "pending_count_before": 1,
+      "pending_count_after": 1,
+      "flags_before": [
+        "38.7"
+      ],
+      "flags_after": [
+        "38.7"
+      ],
+      "changed": false
+    },
+    {
+      "id": "C04",
+      "targets": 1,
+      "hits_before": 0,
+      "hits_after": 0,
+      "pending_count_before": 1,
+      "pending_count_after": 1,
+      "flags_before": [],
+      "flags_after": [],
+      "changed": false
+    },
+    {
+      "id": "C05",
+      "targets": 1,
+      "hits_before": 0,
+      "hits_after": 0,
+      "pending_count_before": 1,
+      "pending_count_after": 1,
+      "flags_before": [],
+      "flags_after": [],
+      "changed": false
+    },
+    {
+      "id": "C06",
+      "targets": 1,
+      "hits_before": 0,
+      "hits_after": 0,
+      "pending_count_before": 1,
+      "pending_count_after": 1,
+      "flags_before": [],
+      "flags_after": [],
+      "changed": false
+    },
+    {
+      "id": "F01",
+      "targets": 3,
+      "hits_before": 1,
+      "hits_after": 1,
+      "pending_count_before": 0,
+      "pending_count_after": 0,
+      "flags_before": [],
+      "flags_after": [],
+      "changed": false
+    },
+    {
+      "id": "F02",
+      "targets": 3,
+      "hits_before": 3,
+      "hits_after": 3,
+      "pending_count_before": 0,
+      "pending_count_after": 0,
+      "flags_before": [],
+      "flags_after": [],
+      "changed": false
+    },
+    {
+      "id": "F03",
+      "targets": 3,
+      "hits_before": 2,
+      "hits_after": 2,
+      "pending_count_before": 0,
+      "pending_count_after": 0,
+      "flags_before": [],
+      "flags_after": [],
+      "changed": false
+    },
+    {
+      "id": "F04",
+      "targets": 2,
+      "hits_before": 0,
+      "hits_after": 0,
+      "pending_count_before": 0,
+      "pending_count_after": 0,
+      "flags_before": [],
+      "flags_after": [],
+      "changed": false
+    },
+    {
+      "id": "F05",
+      "targets": 2,
+      "hits_before": 1,
+      "hits_after": 1,
+      "pending_count_before": 0,
+      "pending_count_after": 0,
+      "flags_before": [],
+      "flags_after": [],
+      "changed": false
+    },
+    {
+      "id": "F06",
+      "targets": 2,
+      "hits_before": 1,
+      "hits_after": 1,
+      "pending_count_before": 0,
+      "pending_count_after": 0,
+      "flags_before": [],
+      "flags_after": [],
+      "changed": false
+    },
+    {
+      "id": "Q01",
+      "targets": 0,
+      "hits_before": 0,
+      "hits_after": 0,
+      "pending_count_before": 0,
+      "pending_count_after": 0,
+      "flags_before": [],
+      "flags_after": [],
+      "changed": false
+    },
+    {
+      "id": "Q02",
+      "targets": 0,
+      "hits_before": 0,
+      "hits_after": 0,
+      "pending_count_before": 0,
+      "pending_count_after": 0,
+      "flags_before": [],
+      "flags_after": [],
+      "changed": false
+    },
+    {
+      "id": "Q03",
+      "targets": 0,
+      "hits_before": 0,
+      "hits_after": 0,
+      "pending_count_before": 0,
+      "pending_count_after": 0,
+      "flags_before": [],
+      "flags_after": [],
+      "changed": false
+    },
+    {
+      "id": "Q04",
+      "targets": 0,
+      "hits_before": 0,
+      "hits_after": 0,
+      "pending_count_before": 1,
+      "pending_count_after": 1,
+      "flags_before": [],
+      "flags_after": [],
+      "changed": false
+    },
+    {
+      "id": "Q05",
+      "targets": 0,
+      "hits_before": 0,
+      "hits_after": 0,
+      "pending_count_before": 0,
+      "pending_count_after": 0,
+      "flags_before": [],
+      "flags_after": [],
+      "changed": false
+    },
+    {
+      "id": "Q06",
+      "targets": 0,
+      "hits_before": 0,
+      "hits_after": 0,
+      "pending_count_before": 0,
+      "pending_count_after": 0,
+      "flags_before": [],
+      "flags_after": [],
+      "changed": false
+    }
+  ]
+}

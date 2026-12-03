@@ -8,14 +8,14 @@
 >
 > **DO NOT EDIT MANUALLY**
 
-- Updated at: `2026-11-25T13:44:02.722Z`
-- Source hash: `1cf70fec531f2cd82b7d78689f9bc2fd2a2055143f11dc21aa8511f0cfbf22f4`
+- Updated at: `2026-12-03T15:52:33.020327+08:00`
+- Source hash: `169a6e876949014eeda2ddd0e2780a756e01bad09b6e068359309fb3fa41616c`
 - Phase: **Alpha**
-- Repo: `codex/ui-hospital-record-v1@f6b1cdb582534fb60cb319c9cc2ae577f3bdcd30`
+- Repo: `codex/ui-hospital-record-v1@fe28a97727d7394d07756a4b0152ca4c3143e9fb`
 - Base main: `a1f38cd1b5601e624a7dc22bc3462664951a8238`
 - Active PR: [#115](https://github.com/awa606/medical_record_agent/pull/115) · DRAFT
 - Last merged PR: [#112](https://github.com/awa606/medical_record_agent/pull/112) · MERGED · `a1f38cd1b5601e624a7dc22bc3462664951a8238`
-- Forecast Alpha Exit: **5.1 仍为 VERIFY，5.3 为 BACKLOG。结课双平台工程结果独立留证，正式 Alpha 与院内验收按既有标准执行。**
+- Forecast Alpha Exit: **硬件延期，Alpha 出口日期待定。实时草稿研究与正式三路径验收分开。**
 
 ## Progress
 
@@ -54,8 +54,8 @@
 
 ## Next
 
-- Single next task: 用既有四题资料判读包开展 5.1 的合成场景临床评阅，按独立判据记录医师能否区分患者原话、文书规定及两者均缺证据的情况。
-- Parallel waiting task: 已用同一份合成病历复核普通就诊首屏。独立医生实际阅读、真实授权配对、校方评分及医院放行待对应回执。
+- Single next task: 先用独立换说法核对 C02 明确撤回的旧药名退出当前正文，再接通整句再次修订。5.1 继续补同版三路径验收。
+- Parallel waiting task: 目标硬件延期，1.2 仍受阻；5.3 等待 5.1 完成。
 
 ## Manual Actions
 

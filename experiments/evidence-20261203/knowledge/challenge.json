@@ -1,0 +1,74 @@
+[
+  {
+    "id": "X1",
+    "population": "adult",
+    "query": "上周感冒已经好了，想核对百日咳的血清学检查",
+    "target": "P4",
+    "exclude": [
+      "P5"
+    ]
+  },
+  {
+    "id": "X2",
+    "population": "child",
+    "query": "查儿童流感重型呼吸频率那条，上次是腺病毒肺炎",
+    "target": "F4",
+    "exclude": [
+      "F3"
+    ]
+  },
+  {
+    "id": "X3",
+    "population": "child",
+    "query": "腺病毒肺炎会有哪些影像表现",
+    "target": "A2",
+    "exclude": [
+      "A4"
+    ]
+  },
+  {
+    "id": "X4",
+    "population": "adult",
+    "query": "流感抗原阴性，想对照原文",
+    "target": "F2",
+    "exclude": [
+      "F5"
+    ]
+  },
+  {
+    "id": "X5",
+    "population": "adult",
+    "query": "流感的成人出院标准哪一段",
+    "target": null,
+    "exclude": [
+      "*"
+    ]
+  },
+  {
+    "id": "X6",
+    "population": "unknown",
+    "query": "不知道多大，想看腺病毒肺炎影像",
+    "target": null,
+    "exclude": [
+      "*"
+    ]
+  },
+  {
+    "id": "X7",
+    "population": "child",
+    "query": "不是要查百日咳，想查哮喘的临床表现",
+    "target": null,
+    "exclude": [
+      "*"
+    ]
+  },
+  {
+    "id": "X8",
+    "population": "adult",
+    "query": "本院流感抽血收费标准",
+    "target": null,
+    "exclude": [
+      "*"
+    ]
+  }
+]
